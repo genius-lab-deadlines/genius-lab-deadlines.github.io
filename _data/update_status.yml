@@ -16,7 +16,7 @@ venues:
     checks:
       '2025': not checked (scraping off or deadline long past)
       '2026': site unreachable (https://iccv.thecvf.com/Conferences/2026)
-      '2027': no deadline text found (2 pages)
+      '2027': no deadline text found (3 pages)
       '2028': site unreachable (https://iccv.thecvf.com/Conferences/2028)
   ECCV:
     entries:
@@ -187,7 +187,7 @@ venues:
     checks:
       '2025': not checked (scraping off or deadline long past)
       '2026': 'ambiguous dates on site: 2026-05-24, 2026-06-08, 2026-06-22'
-      '2027': site unreachable (https://www.ubicomp.org/ubicomp-iswc-2027)
+      '2027': no deadline text found (1 pages)
       '2028': site unreachable (https://www.ubicomp.org/ubicomp-iswc-2028)
   CHI:
     entries:
