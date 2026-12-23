@@ -12,11 +12,11 @@ venues:
       '2028': site unreachable (https://cvpr.thecvf.com/Conferences/2028)
   ICCV:
     entries:
-    - 'ICCV 2027: estimated from 2025'
+    - 'ICCV 2027: ccf'
     checks:
       '2025': not checked (scraping off or deadline long past)
       '2026': site unreachable (https://iccv.thecvf.com/Conferences/2026)
-      '2027': no deadline text found (5 pages)
+      '2027': no deadline text found (4 pages)
       '2028': site unreachable (https://iccv.thecvf.com/Conferences/2028)
   ECCV:
     entries:
@@ -133,7 +133,7 @@ venues:
     checks:
       '2025': not checked (scraping off or deadline long past)
       '2026': no deadline text found (5 pages)
-      '2027': no deadline text found (2 pages)
+      '2027': no deadline text found (3 pages)
       '2028': site unreachable (https://sigmobile.org/mobisys/2028/)
   SenSys:
     entries:
